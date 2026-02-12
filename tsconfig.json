@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "module": "commonjs", // NestJS + decorators safe
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "experimentalDecorators": true, // must for decorators
+    "emitDecoratorMetadata": true, // must for class-validator
+    "strict": true, // enable strict mode
+    "strictPropertyInitialization": false, // DTO fields without constructor init allowed
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "incremental": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "removeComments": true,
+    "sourceMap": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
